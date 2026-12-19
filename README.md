@@ -1,5 +1,7 @@
 # Running coding agents remotely: the config
 
+![A purple kraken in glasses holds a glowing server, a terminal window in every arm and dozens more around it](kraken-hero.jpg)
+
 The config excerpts from the KubeCon + CloudNativeCon North America 2026
 Tip Talk "A Hundred Agent Sessions on One Box: Tips for Running Coding Agents
 Remotely", by Michael Rishi Forrester. Each tip has a section here and a
@@ -10,6 +12,8 @@ tmux on one always-on Linux host, one tmux session per repo. Workstations are
 thin clients that attach over ssh from Windows Terminal and WSL. The machines
 are labeled as on the slides: **alpha** is the always-on host, **beta** and
 **right** are the workstations.
+
+![The setup: terminals on the desktop and laptops, one tab per session, reach one always-on box over ssh, where tmux holds a session per repo with the agents inside and cron beside them](architecture.png)
 
 For a complete setup you can run, from one empty Debian 13 server to tip 5 in
 about 30 minutes, follow [the quickstart](QUICKSTART.md). The five tips as
