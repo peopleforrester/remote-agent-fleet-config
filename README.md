@@ -61,7 +61,7 @@ hand is wrong by the next clone.
 [`tip-1-attach-helpers/alpha-sessions`](tip-1-attach-helpers/alpha-sessions)
 
 ```bash
-alias portfolio-agentic-covenants='ncs portfolio-agentic-covenants /home/michael/repos/portfolio/agentic-covenants'
+alias portfolio-agentic-covenants='ncs portfolio-agentic-covenants /home/michael/repos/tech-books/agentic-covenants'
 ```
 
 [`tip-1-attach-helpers/crontab`](tip-1-attach-helpers/crontab)
